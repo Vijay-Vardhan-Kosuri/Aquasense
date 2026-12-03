@@ -7,3 +7,5 @@ export function validatePasswordStrength(password) {
   if (p.length < 8) return "Password must be at least 8 characters.";
   return null;
 }
+
+export const MIN_PASSWORD_LENGTH = 8;
