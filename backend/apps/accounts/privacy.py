@@ -7,3 +7,5 @@ def mask_email(email: str) -> str:
 def mask_phone(phone: str) -> str:
     digits = str(phone or "").strip()
     return f"***-{digits[-4:]}" if len(digits) >= 4 else "****"
+
+__all__ = ["mask_email", "mask_phone"]
