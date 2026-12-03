@@ -6,3 +6,6 @@ def validate_reading_values(prev_val: float, curr_val: float, max_delta: float =
     if (curr_val - prev_val) > max_delta:
         return False, "impossible_spike"
     return True, "valid"
+
+def compute_quality_score(total: int, valid: int) -> float:
+    return round((valid / max(total, 1)) * 100.0, 2)
