@@ -13,3 +13,5 @@ export default function MissionHighlights({ items = [] }) {
     </div>
   );
 }
+
+MissionHighlights.displayName = "MissionHighlights";
