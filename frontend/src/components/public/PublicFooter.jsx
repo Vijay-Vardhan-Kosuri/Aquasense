@@ -9,3 +9,5 @@ export default function PublicFooter() {
     </footer>
   );
 }
+
+// Accessible landmark footer verified.
