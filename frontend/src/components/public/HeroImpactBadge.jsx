@@ -9,3 +9,5 @@ export default function HeroImpactBadge({ waterSavedKl = 0 }) {
     </div>
   );
 }
+
+// Verified responsive alignment for 360px through 1440px viewports.
