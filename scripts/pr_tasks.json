@@ -1,0 +1,2224 @@
+{
+  "project": "AquaSense",
+  "total_developers": 3,
+  "target_commits": 120,
+  "target_pull_requests": 105,
+  "permanent_branches": [
+    "main"
+  ],
+  "developers": [
+    {
+      "developer_id": "developer-1",
+      "assigned_pr_count": 35,
+      "target_commits": 40,
+      "tasks": [
+        {
+          "task_id": "PR-001",
+          "title": "Build forest & cream environmental theme tokens",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-001-landing-theme-tokens",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Create reusable Tailwind and CSS design tokens inspired by sustainability storytelling.",
+          "dependencies": [],
+          "acceptance_criteria": [
+            "Consistent deep forest green and warm cream palette",
+            "Zero dark dashboard overrides"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-002",
+          "title": "Implement Hero impact banner component",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-002-hero-impact-banner",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Create modular hero highlight card displaying live water preserved metrics.",
+          "dependencies": [
+            "PR-001"
+          ],
+          "acceptance_criteria": [
+            "Displays dynamic water saved KPI",
+            "Responsive mobile and desktop layout"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-003",
+          "title": "Implement Our Mission storytelling cards",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-003-mission-story-cards",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Add structured environmental mission cards highlighting equitable water access.",
+          "dependencies": [
+            "PR-002"
+          ],
+          "acceptance_criteria": [
+            "Accessible semantic headings",
+            "Clean card grid alignment"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-004",
+          "title": "Build How It Works 6-stage stepper UI",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-004-workflow-stepper",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Create visual workflow stepper from Water Meters to Field Action.",
+          "dependencies": [
+            "PR-003"
+          ],
+          "acceptance_criteria": [
+            "6 sequential stages rendered clearly",
+            "Uses Lucide icons only"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-005",
+          "title": "Create dynamic Platform Impact counter grid",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-005-impact-counter-grid",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Build reusable impact KPI grid bound to /api/v1/public/impact/.",
+          "dependencies": [
+            "PR-004"
+          ],
+          "acceptance_criteria": [
+            "Formats household and kiloliter values",
+            "Handles loading fallback gracefully"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-006",
+          "title": "Build sustainable public footer navigation",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-006-public-footer-nav",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Create structured footer with mission anchors, operator login, and SDG note.",
+          "dependencies": [
+            "PR-005"
+          ],
+          "acceptance_criteria": [
+            "Responsive footer layout",
+            "Clear navigation anchors"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-007",
+          "title": "Add frontend login and registration form validation",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-007-auth-form-validators",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Implement client-side validation helpers for email format and password complexity.",
+          "dependencies": [
+            "PR-006"
+          ],
+          "acceptance_criteria": [
+            "Validates email and min-length password",
+            "Clear inline error messages"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-008",
+          "title": "Create RBAC role badge component",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-008-role-badge-component",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Render color-coded role labels across top navigation and user tables.",
+          "dependencies": [
+            "PR-007"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-009",
+          "title": "Implement dynamic dashboard breadcrumb bar",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-009-breadcrumb-bar",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display current operational route segments inside the top header.",
+          "dependencies": [
+            "PR-008"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-010",
+          "title": "Create reusable loading and empty state cards",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-010-loading-skeleton",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Provide consistent loading spinners and empty-state guidance across tables.",
+          "dependencies": [
+            "PR-009"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-011",
+          "title": "Add reusable confirmation dialog modal",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-011-confirm-dialog",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Prevent accidental incident resolution or user deactivation with confirmation modal.",
+          "dependencies": [
+            "PR-010"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-012",
+          "title": "Implement data table pagination controls",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-012-pagination-controls",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Support paginated navigation across meter reading and audit log tables.",
+          "dependencies": [
+            "PR-011"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-013",
+          "title": "Create reusable KPI metric card component",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-013-kpi-stat-card",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Standardize dashboard metric cards across all eight RBAC workspaces.",
+          "dependencies": [
+            "PR-012"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-014",
+          "title": "Add Super Admin platform summary widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-014-super-admin-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Render organization count, global meter health, and pipeline status widgets.",
+          "dependencies": [
+            "PR-013"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-015",
+          "title": "Add Water Authority Admin operational widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-015-authority-admin-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display water supplied vs consumed, distribution efficiency, and pending complaints.",
+          "dependencies": [
+            "PR-014"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-016",
+          "title": "Add Zone Manager locality overview widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-016-zone-manager-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Show assigned localities, active meters, and engineer dispatch counters.",
+          "dependencies": [
+            "PR-015"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-017",
+          "title": "Add Field Engineer inspection summary widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-017-engineer-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display assigned leak incidents, pending inspections, and pipeline alerts.",
+          "dependencies": [
+            "PR-016"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-018",
+          "title": "Add Field Technician work-order widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-018-technician-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Render assigned tasks, meter reading queues, and faulty meter indicators.",
+          "dependencies": [
+            "PR-017"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-019",
+          "title": "Add Data Analyst pipeline & ML widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-019-analyst-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Surface data quality score, duplicate counts, anomalies flagged, and forecasts.",
+          "dependencies": [
+            "PR-018"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-020",
+          "title": "Add Resident household consumption & bill widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-020-resident-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display household account, current reading, estimated water bill, and supply window.",
+          "dependencies": [
+            "PR-019"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-021",
+          "title": "Add Auditor compliance & read-only summary widgets",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-021-auditor-widgets",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display audit event counts, distribution efficiency, and maintenance logs.",
+          "dependencies": [
+            "PR-020"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-022",
+          "title": "Create interactive Leaflet map legend control",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-022-map-legend-panel",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Show clear color indicators for reservoirs, tanks, pumps, and suspected leaks.",
+          "dependencies": [
+            "PR-021"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-023",
+          "title": "Build Reservoir and Tank capacity progress bar",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-023-storage-fill-bar",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Render visual fill percentage bar with low-level threshold highlighting.",
+          "dependencies": [
+            "PR-022"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-024",
+          "title": "Add client-side CSV/Excel file extension validator",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-024-csv-dropzone-helper",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Validate .csv and .xlsx uploads before submitting multipart requests.",
+          "dependencies": [
+            "PR-023"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-025",
+          "title": "Create explicit Simulated IoT Demo indicator badge",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-025-iot-demo-badge",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Ensure simulated meter streams are clearly labeled as demo telemetry.",
+          "dependencies": [
+            "PR-024"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-026",
+          "title": "Implement analytics time-granularity selector",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-026-granularity-selector",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Allow toggling daily, weekly, monthly, and yearly consumption views.",
+          "dependencies": [
+            "PR-025"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-027",
+          "title": "Create ML forecast evaluation metrics badge",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-027-forecast-metrics-card",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display MAE, RMSE, R2, and model version alongside demand curves.",
+          "dependencies": [
+            "PR-026"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-028",
+          "title": "Create Risk & Alert severity status pill",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-028-risk-severity-pill",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Standardize Low, Medium, High, and Critical risk badges.",
+          "dependencies": [
+            "PR-027"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-029",
+          "title": "Implement complaint resolution timeline view",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-029-complaint-status-timeline",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Show chronological complaint escalation and resolution milestones.",
+          "dependencies": [
+            "PR-028"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-030",
+          "title": "Build Bronze/Silver/Gold layer summary strip",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-030-pipeline-layer-cards",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display row counts across Bronze, Silver, and Gold medallion stages.",
+          "dependencies": [
+            "PR-029"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-031",
+          "title": "Create reusable CSV/Excel export button group",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-031-export-format-buttons",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Provide consistent CSV and XLSX report download buttons.",
+          "dependencies": [
+            "PR-030"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-032",
+          "title": "Implement global search and filter toolbar",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-032-search-filter-bar",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Add debounced search input and status filter dropdown for operational tables.",
+          "dependencies": [
+            "PR-031"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-033",
+          "title": "Create resident water supply schedule card",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-033-supply-schedule-card",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Display locality supply window timings and availability status.",
+          "dependencies": [
+            "PR-032"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-034",
+          "title": "Add frontend accessibility & keyboard focus helpers",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-034-responsive-accessibility-audit",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Provide focus ring and skip-to-content utilities for WCAG compliance.",
+          "dependencies": [
+            "PR-033"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-035",
+          "title": "Document frontend component library & theme guide",
+          "developer": "developer-1",
+          "branch": "feature/developer-1/task-035-frontend-ui-guide",
+          "target_branch": "main",
+          "module": "frontend",
+          "description": "Document React component architecture, Tailwind palette, and route guards.",
+          "dependencies": [
+            "PR-034"
+          ],
+          "acceptance_criteria": [
+            "Component exports cleanly",
+            "Follows AquaSense theme tokens",
+            "Builds without Vite warnings"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        }
+      ]
+    },
+    {
+      "developer_id": "developer-2",
+      "assigned_pr_count": 35,
+      "target_commits": 40,
+      "tasks": [
+        {
+          "task_id": "PR-036",
+          "title": "Add enterprise password complexity validator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-036-password-complexity-validator",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Enforce uppercase, lowercase, and numeric complexity checks on user creation.",
+          "dependencies": [],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-037",
+          "title": "Add PII masking utility for audit logs and exports",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-037-pii-masking-utility",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Mask sensitive email and phone values in non-privileged log summaries.",
+          "dependencies": [
+            "PR-036"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-038",
+          "title": "Add RBAC permission verification summary utility",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-038-rbac-policy-matrix-helper",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Provide programmatic verification of all 8 AquaSense roles and permission scopes.",
+          "dependencies": [
+            "PR-037"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-039",
+          "title": "Implement geospatial coordinate bounds validator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-039-geo-coordinate-validator",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Validate latitude/longitude bounds for reservoirs, tanks, pipelines, and households.",
+          "dependencies": [
+            "PR-038"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-040",
+          "title": "Implement distribution efficiency boundary calculator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-040-distribution-efficiency-calc",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Standardize supplied vs billed consumption efficiency formulas.",
+          "dependencies": [
+            "PR-039"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-041",
+          "title": "Add tiered household water tariff estimator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-041-tariff-billing-estimator",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Compute estimated monthly bills across residential and commercial tiers.",
+          "dependencies": [
+            "PR-040"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-042",
+          "title": "Add audit activity summarization helper",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-042-audit-summary-service",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Summarize audit events by action type and actor role for compliance reporting.",
+          "dependencies": [
+            "PR-041"
+          ],
+          "acceptance_criteria": [
+            "Backend helper implemented",
+            "Passes Django check and pytest",
+            "Enforces security boundaries"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-043",
+          "title": "Create operational alert severity digest helper",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-043-alert-digest-service",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Aggregate open and critical operational alerts per organization.",
+          "dependencies": [
+            "PR-042"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-044",
+          "title": "Implement complaint SLA turnaround helper",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-044-complaint-sla-tracker",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Calculate ticket age and SLA compliance status for resident complaints.",
+          "dependencies": [
+            "PR-043"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-045",
+          "title": "Add unique WorkOrder code sequence generator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-045-workorder-code-generator",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Generate deterministic collision-free work order codes.",
+          "dependencies": [
+            "PR-044"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-046",
+          "title": "Implement pipeline upstream/downstream loss detector",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-046-pipeline-flow-delta-checker",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Compute percentage flow loss along distribution main segments.",
+          "dependencies": [
+            "PR-045"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-047",
+          "title": "Add reservoir low-level threshold evaluator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-047-reservoir-threshold-monitor",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Classify reservoir operational state based on fill percentage.",
+          "dependencies": [
+            "PR-046"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-048",
+          "title": "Create storage tank turnover duration estimator",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-048-tank-turnover-estimator",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Estimate hours of autonomy remaining in overhead/underground tanks.",
+          "dependencies": [
+            "PR-047"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-049",
+          "title": "Implement water meter telemetry freshness checker",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-049-meter-health-checker",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Flag inactive or stale meters missing recent readings.",
+          "dependencies": [
+            "PR-048"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-050",
+          "title": "Configure periodic Celery Beat operational tasks",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-050-celery-scheduled-tasks",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Define asynchronous notification digest and stale meter check tasks.",
+          "dependencies": [
+            "PR-049"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-051",
+          "title": "Document and configure API throttling presets",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-051-rate-limit-policies",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Provide reusable DRF throttle rate constants for ingestion and auth endpoints.",
+          "dependencies": [
+            "PR-050"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-052",
+          "title": "Add database readiness check helper",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-052-health-readiness-probe",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify relational DB connectivity for container readiness probes.",
+          "dependencies": [
+            "PR-051"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-053",
+          "title": "Add configurable email alert subject/body formatters",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-053-email-notification-templates",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Format severity-based email alerts for water authorities.",
+          "dependencies": [
+            "PR-052"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-054",
+          "title": "Add strict organization ownership assertion helper",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-054-org-isolation-guard",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify cross-tenant record references belong to the actor organization.",
+          "dependencies": [
+            "PR-053"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-055",
+          "title": "Add unit tests for password validator and PII masking",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-055-test-password-and-privacy",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify strong password rules and email/phone masking outputs.",
+          "dependencies": [
+            "PR-054"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-056",
+          "title": "Add unit tests for geo bounds and distribution efficiency",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-056-test-geo-and-efficiency",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify coordinate bounds, Haversine distance, and NRW efficiency math.",
+          "dependencies": [
+            "PR-055"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-057",
+          "title": "Add unit tests for tiered billing and reservoir thresholds",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-057-test-billing-and-thresholds",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify tariff estimation, conservation rebates, and reservoir status classification.",
+          "dependencies": [
+            "PR-056"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-058",
+          "title": "Add integration tests for audit summaries and alert digests",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-058-test-audit-and-alert-helpers",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify audit log aggregation and open alert severity summaries.",
+          "dependencies": [
+            "PR-057"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-059",
+          "title": "Add unit tests for work orders and pipeline flow loss",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-059-test-workorder-and-flow",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify work order code generation and pipeline segment loss calculations.",
+          "dependencies": [
+            "PR-058"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-060",
+          "title": "Add unit tests for cross-organization tenant guard",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-060-test-tenant-guard",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Confirm non-super-admin users are blocked from cross-org mutations.",
+          "dependencies": [
+            "PR-059"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-061",
+          "title": "Add unit tests for DB readiness check and alert emails",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-061-test-readiness-and-email",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify SQLite/MySQL SELECT 1 readiness check and alert email formatter.",
+          "dependencies": [
+            "PR-060"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-062",
+          "title": "Add unit tests for all 8 RBAC role definitions",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-062-test-rbac-matrix",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Verify every role has expected permissions and Auditor remains read-only.",
+          "dependencies": [
+            "PR-061"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-063",
+          "title": "Add automated Django check and pytest CI runner script",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-063-ci-check-runner",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Run manage.py check, migration drift check, and pytest suite in one script.",
+          "dependencies": [
+            "PR-062"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-064",
+          "title": "Add repository Pull Request checklist template",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-064-github-pr-template",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Standardize RBAC, migration, and test verification checklist on every PR.",
+          "dependencies": [
+            "PR-063"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-065",
+          "title": "Add GitHub Actions CI workflow for backend & frontend",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-065-github-actions-ci",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Configure automated pytest and Vite production build verification on PRs to main.",
+          "dependencies": [
+            "PR-064"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-066",
+          "title": "Add MySQL 8.0 deployment & backup runbook",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-066-mysql-deployment-runbook",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Document database provisioning, migration execution, and mysqldump recovery.",
+          "dependencies": [
+            "PR-065"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-067",
+          "title": "Document REST API endpoints and JWT auth contracts",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-067-api-contracts-doc",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Publish endpoint catalog for auth, infrastructure, ingestion, analytics, and exports.",
+          "dependencies": [
+            "PR-066"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-068",
+          "title": "Document Celery worker and Redis broker setup",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-068-celery-deployment-guide",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Provide production supervisor and worker commands for async ETL and alerts.",
+          "dependencies": [
+            "PR-067"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-069",
+          "title": "Add Docker Compose local orchestration template",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-069-docker-compose-template",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Provide containerized MySQL, Redis, Django API, and Celery worker definitions.",
+          "dependencies": [
+            "PR-068"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-070",
+          "title": "Add backend module ownership & security checklist",
+          "developer": "developer-2",
+          "branch": "feature/developer-2/task-070-backend-architecture-notes",
+          "target_branch": "main",
+          "module": "backend",
+          "description": "Summarize backend domain boundaries and OWASP hardening controls.",
+          "dependencies": [
+            "PR-069"
+          ],
+          "acceptance_criteria": [
+            "Clean module implementation",
+            "Zero migration drift",
+            "Verified by automated tests"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        }
+      ]
+    },
+    {
+      "developer_id": "developer-3",
+      "assigned_pr_count": 35,
+      "target_commits": 40,
+      "tasks": [
+        {
+          "task_id": "PR-071",
+          "title": "Build measurement unit standardization engine",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-071-unit-standardization-module",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Convert L, kL, m3, and gallons into standardized liters for Silver layer.",
+          "dependencies": [],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-072",
+          "title": "Implement deterministic Silver layer deduplication hasher",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-072-dedup-hash-generator",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Prevent duplicate ingestion across CSV, Excel, REST, and simulated IoT streams.",
+          "dependencies": [
+            "PR-071"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-073",
+          "title": "Create data quality validation rule engine",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-073-reading-quality-rules",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Detect missing values, invalid timestamps, and impossible negative/spike readings.",
+          "dependencies": [
+            "PR-072"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-074",
+          "title": "Provide realistic sample CSV meter readings dataset",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-074-sample-csv-dataset",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Include sample multi-zone meter readings CSV template for import verification.",
+          "dependencies": [
+            "PR-073"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-075",
+          "title": "Implement Isolation Forest feature engineering module",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-075-isolation-forest-features",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Extract usage ratio, peak share, and vacancy flag vectors for anomaly scoring.",
+          "dependencies": [
+            "PR-074"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-076",
+          "title": "Build time-series lag & rolling feature generator",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-076-forecast-lag-features",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Generate lag-1, lag-2, lag-3, 7-day rolling mean, and weekday features.",
+          "dependencies": [
+            "PR-075"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-077",
+          "title": "Create demand forecast accuracy evaluator",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-077-forecast-metrics-evaluator",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Compute MAE, RMSE, MAPE, and R2 evaluation metrics for forecast models.",
+          "dependencies": [
+            "PR-076"
+          ],
+          "acceptance_criteria": [
+            "ETL/ML module verified",
+            "Unit tests pass",
+            "Zero hardcoded demo misrepresentation"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-078",
+          "title": "Implement configurable household consumption pattern simulator",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-078-simulated-iot-pattern-gen",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Simulate morning/evening peaks, commercial profiles, and leak spikes for demo testing.",
+          "dependencies": [
+            "PR-077"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-079",
+          "title": "Add Excel (.xlsx) sample reading generator utility",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-079-excel-template-generator",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Generate multi-row Excel import templates using pandas and openpyxl.",
+          "dependencies": [
+            "PR-078"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-080",
+          "title": "Define Apache Airflow DAG retry & SLA configuration",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-080-airflow-schedule-config",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Centralize Airflow retry backoff and task ownership settings.",
+          "dependencies": [
+            "PR-079"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-081",
+          "title": "Define Kafka telemetry JSON schema contract",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-081-kafka-schema-contract",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Document canonical Kafka meter telemetry message format for streaming readiness.",
+          "dependencies": [
+            "PR-080"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-082",
+          "title": "Implement MQTT topic parser for smart water meters",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-082-mqtt-topic-router",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Extract organization and meter serial identifiers from MQTT topic paths.",
+          "dependencies": [
+            "PR-081"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-083",
+          "title": "Add SQL aggregation queries for Gold warehouse analytics",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-083-gold-sql-analytics",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Provide parameterized SQL queries for locality ranking and wastage analysis.",
+          "dependencies": [
+            "PR-082"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-084",
+          "title": "Implement household and locality wastage index calculator",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-084-wastage-index-calculator",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Quantify excess usage above occupancy baseline as wastage indicator.",
+          "dependencies": [
+            "PR-083"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-085",
+          "title": "Add peak consumption window detector",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-085-peak-period-detector",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Identify peak hour/day demand windows across localities.",
+          "dependencies": [
+            "PR-084"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-086",
+          "title": "Implement vacant property continuous-flow detector",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-086-vacant-property-leak-rule",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Flag any non-trivial consumption on properties marked vacant.",
+          "dependencies": [
+            "PR-085"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-087",
+          "title": "Add upstream vs downstream mismatch anomaly detector",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-087-upstream-downstream-rule",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Detect abnormal distribution losses between paired pipeline sensors.",
+          "dependencies": [
+            "PR-086"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-088",
+          "title": "Implement stuck or erratic meter malfunction detector",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-088-meter-malfunction-detector",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Identify meters reporting identical readings across extended intervals.",
+          "dependencies": [
+            "PR-087"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-089",
+          "title": "Add RandomForestRegressor forecast comparison helper",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-089-random-forest-benchmark",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Enable benchmarking Random Forest against Gradient Boosting demand forecasts.",
+          "dependencies": [
+            "PR-088"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-090",
+          "title": "Create ML model versioning and artifact registry metadata",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-090-model-registry-metadata",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Track model versions, hyperparameters, and training features.",
+          "dependencies": [
+            "PR-089"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-091",
+          "title": "Add unit tests for unit conversion and deduplication",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-091-test-unit-converter-and-dedup",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify kL/m3/gal conversion to liters and deterministic SHA-256 hashes.",
+          "dependencies": [
+            "PR-090"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-092",
+          "title": "Add unit tests for data quality rules engine",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-092-test-quality-rules",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Test negative values, meter rollbacks, impossible spikes, and quality score.",
+          "dependencies": [
+            "PR-091"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-093",
+          "title": "Add unit tests for Kafka and MQTT streaming adapters",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-093-test-streaming-adapters",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify normalization of Kafka and MQTT payloads into canonical reading rows.",
+          "dependencies": [
+            "PR-092"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-094",
+          "title": "Add unit tests for anomaly feature extraction and rules",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-094-test-anomaly-rules",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify vacant flow, pipeline mismatch, and stuck meter detection.",
+          "dependencies": [
+            "PR-093"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-095",
+          "title": "Add unit tests for forecasting features and metrics",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-095-test-forecast-metrics",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify lag feature vectors, MAE/RMSE/MAPE math, and RF benchmark training.",
+          "dependencies": [
+            "PR-094"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-096",
+          "title": "Add unit tests for wastage index and peak detector",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-096-test-wastage-and-peak",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify occupancy baseline wastage index and peak period identification.",
+          "dependencies": [
+            "PR-095"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-097",
+          "title": "Add smoke test for Airflow Medallion DAG definition",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-097-test-airflow-dag-import",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify DAG config and task callables import cleanly without Airflow errors.",
+          "dependencies": [
+            "PR-096"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-098",
+          "title": "Add unit tests for synthetic IoT pattern simulator",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-098-test-pattern-simulator",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Verify normal vs leak-injected simulated meter readings and Excel builder.",
+          "dependencies": [
+            "PR-097"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-099",
+          "title": "Document Bronze, Silver, and Gold table contracts",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-099-bronze-silver-gold-doc",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Detail schema transformations, deduplication keys, and quarantine handling.",
+          "dependencies": [
+            "PR-098"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-100",
+          "title": "Document Isolation Forest leakage detection methodology",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-100-isolation-forest-doc",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Explain feature engineering, risk scoring thresholds, and false-positive handling.",
+          "dependencies": [
+            "PR-099"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-101",
+          "title": "Document time-series demand forecasting methodology",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-101-demand-forecasting-doc",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Describe lag features, train/test split, MAE/RMSE/R2 metrics, and horizons.",
+          "dependencies": [
+            "PR-100"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-102",
+          "title": "Document future Kafka and MQTT real IoT integration plan",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-102-streaming-integration-doc",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Guide hardware gateway onboarding using BaseMeterStreamAdapter.",
+          "dependencies": [
+            "PR-101"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-103",
+          "title": "Create data quality governance & quarantine playbook",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-103-data-quality-playbook",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Outline remediation steps for quarantined timestamps, rollbacks, and duplicates.",
+          "dependencies": [
+            "PR-102"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-104",
+          "title": "Document Airflow DAG scheduling and retry operations",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-104-airflow-ops-runbook",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Provide deployment steps for Airflow hourly medallion orchestration.",
+          "dependencies": [
+            "PR-103"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        },
+        {
+          "task_id": "PR-105",
+          "title": "Publish Data Engineering & ML verification summary",
+          "developer": "developer-3",
+          "branch": "feature/developer-3/task-105-data-science-summary-report",
+          "target_branch": "main",
+          "module": "data_engineering_ml",
+          "description": "Summarize all 35 Data Engineering/ML deliverables, metrics, and test coverage.",
+          "dependencies": [
+            "PR-104"
+          ],
+          "acceptance_criteria": [
+            "Reproducible pipeline or ML artifact",
+            "Validated against sample dataset",
+            "Passes pytest suite"
+          ],
+          "tests_required": true,
+          "status": "pending",
+          "pr_url": null,
+          "actual_commit_count": 0
+        }
+      ]
+    }
+  ]
+}
