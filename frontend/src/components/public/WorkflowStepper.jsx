@@ -16,3 +16,5 @@ export default function WorkflowStepper() {
     </ol>
   );
 }
+
+export const STAGE_COUNT = PIPELINE_STAGES.length;
