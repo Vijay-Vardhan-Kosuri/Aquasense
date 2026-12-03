@@ -8,3 +8,6 @@ class AquaSensePasswordValidator:
 
     def get_help_text(self):
         return "Use at least 8 characters including an uppercase letter and a number."
+
+def is_strong_password(pw: str) -> bool:
+    return len(pw) >= 8 and any(c.isupper() for c in pw) and any(c.isdigit() for c in pw)
