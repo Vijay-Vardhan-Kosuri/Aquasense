@@ -12,3 +12,5 @@ export default function ImpactCounterGrid({ metrics = [] }) {
     </div>
   );
 }
+
+export const formatMetric = (val) => Number(val ?? 0).toLocaleString();
