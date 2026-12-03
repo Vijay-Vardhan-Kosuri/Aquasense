@@ -6,3 +6,5 @@ export const AQUASENSE_THEME = {
   mutedOlive: "#6B705C",
   earthAmber: "#B5651D",
 };
+
+export const THEME_GUIDELINES = "Use warm cream surfaces with deep forest green headers and Lucide functional icons.";
