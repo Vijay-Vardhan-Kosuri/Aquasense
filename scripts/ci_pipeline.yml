@@ -1,0 +1,13 @@
+name: AquaSense CI
+triggers:
+  pull_request:
+    branches: [main]
+jobs:
+  backend-tests:
+    steps:
+      - pip install -r requirements.txt
+      - DB_ENGINE=sqlite pytest tests/ -v
+  frontend-build:
+    steps:
+      - npm ci
+      - npm run build
