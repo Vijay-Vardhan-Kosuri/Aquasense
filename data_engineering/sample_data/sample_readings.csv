@@ -1,3 +1,4 @@
 meter_serial,reading_timestamp,previous_reading,current_reading,unit,meter_status
 MTR-AQS-0001,2026-12-01T08:00:00Z,10500,10940,L,active
 MTR-AQS-0002,2026-12-01T08:00:00Z,11200,11710,L,active
+MTR-AQS-0003,2026-12-01T08:00:00Z,12000,14950,L,active
